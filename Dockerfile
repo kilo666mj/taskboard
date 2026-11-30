@@ -1,4 +1,4 @@
-FROM golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34 AS build
+FROM golang:1.27.4-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS build
 ARG VERSION=dev
 # Older base images still include emSign ECC Root CA - G3. Disable it when
 # present, and verify the actual bundle even when Debian has removed it.
