@@ -77,8 +77,8 @@ github.com/yosida95/uritemplate/v3 v3.0.2/go.mod h1:ILOh0sOhIJR3+L/8afwt/kE++YT0
 github.com/yuin/goldmark v1.4.13/go.mod h1:6yULJ656Px+3vBD8DxQVa3kxgyrAnzto9xy5taEt/CY=
 go.michaelspost.com/mcpkit v0.2.0 h1:yPLKgDtPvYwM3QswkKjgV0hXWF7BTOfijCXl7kZN1Y0=
 go.michaelspost.com/mcpkit v0.2.0/go.mod h1:BtKSPI3IqSyowCfL3h6hQWdd1S8JaDPZWW2VeSkcp3E=
-go.michaelspost.com/oidcrp v0.4.5 h1:U9/FlIGQMbGrOLizkPdn4Bbw7bU8a/TpJsMCquQN2J4=
-go.michaelspost.com/oidcrp v0.4.5/go.mod h1:u2snHDd7IlyiPD8WhVShj2KdM5v7s7wxNzOcoutcURs=
+go.michaelspost.com/oidcrp v0.4.6 h1:85TIm//tBU6Xv1POl3SIBQak0MfsLI+TyEAHg6/gtwQ=
+go.michaelspost.com/oidcrp v0.4.6/go.mod h1:ncluDwaqf66xfa3GEPw1xQqNQoPhvB+JatxZxN3mnIY=
 go.michaelspost.com/pwa-kit v0.4.1 h1:sspzAE2SeVbUWnVDwialAjiMndBB4NvYbjjIqvPeyUo=
 go.michaelspost.com/pwa-kit v0.4.1/go.mod h1:L9NEszGZnxY8ugNLQ+UFuU0cnUm/iIjPdVFyR+LYFnE=
 go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
