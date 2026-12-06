@@ -79,7 +79,6 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .topbar { border-bottom: 1px solid var(--line); background: var(--bg); }
 .topbar-inner { display: flex; gap: 14px; align-items: center; padding: 22px 30px; min-height: 88px; }
 .page-heading { min-width: 0; }
-.page-heading p { color: var(--muted); font-size: .75rem; margin: 0 0 5px; }
 .page-heading h1 { font-size: 23px; font-weight: 600; letter-spacing: -.6px; margin: 0; overflow-wrap: anywhere; }
 .page-actions { margin-left: auto; display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
 .new-task-button { display: flex; align-items: center; gap: 8px; }
@@ -145,7 +144,6 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .modal input[type="checkbox"] { width: auto; accent-color: var(--cyan); }
 .dialog-heading { display: flex; justify-content: space-between; gap: 15px; align-items: start; }
 .close-button { font-size: 25px; color: var(--muted); }
-.eyebrow { font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 8px; color: var(--muted); }
 .form-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
 .task-modal fieldset { border: 0; margin: 23px 0 0; padding: 0; }
 .task-modal legend { font-size: .85rem; margin-bottom: 10px; }
@@ -316,7 +314,6 @@ html:not([data-can-write="true"]) .cancel-task,.task-card[data-status=done] .can
   .navigation-toggle { display: inline-grid; }
   .topbar-inner { padding: 17px 15px; min-height: 80px; gap: 8px; }
   .page-heading h1 { font-size: 20px; }
-  .page-heading p { font-size: .68rem; }
   .page-actions { gap: 4px; }
   .new-task-button { padding: 9px; font-size: .78rem; gap: 5px; }
   .workspace-list { padding-inline: 18px; }
