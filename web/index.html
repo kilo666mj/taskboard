@@ -43,7 +43,7 @@
     <main id="workspaceMain" class="workspace-main" tabindex="-1">
       <header class="topbar"><div class="topbar-inner">
         <button id="navigationToggle" class="icon-button navigation-toggle" type="button" aria-label="Toggle navigation" aria-controls="workspaceSidebar" aria-expanded="false">☰</button>
-        <div class="page-heading"><p>Workspace / Tasks</p><h1 id="viewTitle">Board</h1></div>
+        <div class="page-heading"><h1 id="viewTitle">Board</h1></div>
         <div class="page-actions">
           <button id="themeButton" class="icon-button" type="button" aria-label="Switch to dark theme" title="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10Z"/></svg></button>
           <button id="newTaskButton" class="primary new-task-button" type="button" title="Ask an agent (N)"><span aria-hidden="true">+</span> Ask an agent</button>
@@ -98,9 +98,8 @@
   <dialog id="loginDialog" class="modal" aria-labelledby="loginTitle">
     <form id="loginForm" method="dialog">
       <span class="modal-mark" aria-hidden="true"></span>
-      <p class="eyebrow">Private workspace</p>
       <h2 id="loginTitle">Connect to Taskboard</h2>
-      <p id="loginCopy">Use your organization account to continue.</p>
+      <p id="loginCopy" hidden></p>
       <p id="loginError" class="form-error" role="alert"></p>
       <button id="oidcLoginButton" class="primary wide" type="submit">Continue to sign in</button>
     </form>
@@ -111,7 +110,7 @@
       <input id="taskID" type="hidden">
       <input id="taskVersion" type="hidden">
       <div class="dialog-heading">
-        <div><p class="eyebrow">Add work</p><h2 id="taskDialogTitle">New task</h2></div>
+        <div><h2 id="taskDialogTitle">New task</h2></div>
         <button class="close-button" type="button" data-close aria-label="Close">×</button>
       </div>
       <label>Title<input id="taskTitle" maxlength="200" required placeholder="What needs to be done?"></label>
@@ -166,7 +165,7 @@
 
   <dialog id="settingsDialog" class="modal" aria-labelledby="settingsTitle">
     <form id="settingsForm" method="dialog">
-      <div class="dialog-heading"><div><p class="eyebrow">Preferences</p><h2 id="settingsTitle">Task settings</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
+      <div class="dialog-heading"><div><h2 id="settingsTitle">Task settings</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
       <fieldset class="settings-options"><legend>Notifications</legend>
         <label><input id="notifyProgress" type="checkbox" checked> Agent progress and status changes</label>
         <label><input id="notifyReminders" type="checkbox" checked> Due-date reminders</label>
@@ -180,12 +179,12 @@
     </form>
   </dialog>
   <dialog id="analyticsDialog" class="modal analytics-modal" aria-labelledby="analyticsTitle">
-    <div class="dialog-heading"><div><p class="eyebrow">Operations</p><h2 id="analyticsTitle">Delivery analytics</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
+    <div class="dialog-heading"><div><h2 id="analyticsTitle">Delivery analytics</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
     <label>Window<select id="analyticsDays"><option value="7">7 days</option><option value="30" selected>30 days</option><option value="90">90 days</option><option value="365">365 days</option></select></label>
     <p id="analyticsStatus" role="status"></p><div id="analyticsGrid" class="analytics-grid"></div>
   </dialog>
   <dialog id="schedulesDialog" class="modal credentials-modal schedules-modal" aria-labelledby="schedulesTitle">
-    <div class="dialog-heading"><div><p class="eyebrow">Automation</p><h2 id="schedulesTitle">Schedules</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
+    <div class="dialog-heading"><div><h2 id="schedulesTitle">Schedules</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
     <p class="field-help">Each run creates an agent-pickup task. Runners treat it as queued by the person who last saved the schedule.</p>
     <p id="schedulesStatus" role="status"></p>
     <ul id="schedulesList" class="credentials-list schedules-list"></ul>
@@ -218,7 +217,7 @@
     </form>
   </dialog>
   <dialog id="credentialsDialog" class="modal credentials-modal" aria-labelledby="credentialsTitle">
-    <div class="dialog-heading"><div><p class="eyebrow">Administration</p><h2 id="credentialsTitle">Agent credentials</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
+    <div class="dialog-heading"><div><h2 id="credentialsTitle">Agent credentials</h2></div><button class="close-button" type="button" data-close aria-label="Close">×</button></div>
     <p id="credentialsStatus" role="status"></p>
     <div id="credentialToken" class="credential-token" hidden>
       <label>New bearer token. It is shown once, so copy it now.<input id="credentialTokenValue" readonly autocomplete="off" spellcheck="false"></label>
