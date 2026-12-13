@@ -2,18 +2,18 @@ module github.com/kilo666mj/taskboard
 
 go 1.27.1
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/SherClockHolmes/webpush-go v1.4.0
 	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/felixge/httpsnoop v1.1.0
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/oklog/ulid/v2 v2.1.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/robfig/cron/v3 v3.0.1
-	go.michaelspost.com/mcpkit v0.2.0
+	go.michaelspost.com/mcpkit v0.2.1
 	go.michaelspost.com/oidcrp v0.4.6
 	go.michaelspost.com/pwa-kit v0.4.1
 	modernc.org/sqlite v1.64.0
